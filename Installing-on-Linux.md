@@ -4,7 +4,7 @@ A general guide, tested mainly on Ubuntu 14.04
 
 ###Repositories
 ```
-sudo add-apt-repository ppa:fkrull/deadsnakes -y
+sudo add-apt-repository ppa:deadsnakes -y
 sudo add-apt-repository ppa:mc3man/trusty-media -y
 sudo apt-get update -y
 sudo apt-get upgrade -y
